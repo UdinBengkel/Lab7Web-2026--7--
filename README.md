@@ -72,13 +72,13 @@ Hasil Uji Coba (Screenshots)
 
 ### Tampilan Daftar Artikel
 
-![Screenshot Daftar Artikel](gambar/daftar.png)
+![Screenshot Add](gambar/addgambar.png)
 
 ---
 
 
 ### Form Tambah Artikel
 
-![Screenshot Form Tambah](gambar/tambah.png)
+![Screenshot Hasil](gambar/hasil.png)
 
 ---
